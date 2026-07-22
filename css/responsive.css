@@ -1,0 +1,372 @@
+/* ==========================================
+   RESPONSIVE CSS
+========================================== */
+
+/* ===========================
+   Large Laptops (1200px)
+=========================== */
+
+@media (max-width:1200px){
+
+    section{
+        padding:90px 6%;
+    }
+
+    .navbar{
+        padding:18px 6%;
+    }
+
+    .hero-left h1{
+        font-size:54px;
+    }
+
+    .profile-card{
+        width:360px;
+        height:360px;
+    }
+
+}
+
+/* ===========================
+   Tablets (992px)
+=========================== */
+
+@media (max-width:992px){
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:60px;
+
+    }
+
+    .hero-left p{
+
+        margin:auto;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+    .profile-card{
+
+        width:320px;
+        height:320px;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .timeline::before{
+
+        left:25px;
+
+    }
+
+    .timeline-item{
+
+        justify-content:flex-start;
+
+        padding-left:60px;
+
+    }
+
+    .timeline-content{
+
+        width:100%;
+
+    }
+
+}
+
+/* ===========================
+   Mobile Navigation
+=========================== */
+
+@media (max-width:768px){
+
+    .menu-btn{
+
+        display:block;
+
+        color:#fff;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:80px;
+
+        left:-100%;
+
+        width:100%;
+
+        background:#0f172a;
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:30px 0;
+
+        transition:.4s;
+
+        gap:20px;
+
+    }
+
+    .nav-links.active{
+
+        left:0;
+
+    }
+
+    .hero{
+
+        padding-top:130px;
+
+    }
+
+    .hero-left h1{
+
+        font-size:42px;
+
+    }
+
+    .hero-left h2{
+
+        font-size:26px;
+
+    }
+
+    .hero-left h3{
+
+        font-size:22px;
+
+    }
+
+    .hero-left p{
+
+        font-size:16px;
+
+    }
+
+    .profile-card{
+
+        width:280px;
+
+        height:280px;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+    .skills-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .projects-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .services-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .counter-box{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* ===========================
+   Small Mobiles
+=========================== */
+
+@media (max-width:576px){
+
+    section{
+
+        padding:80px 20px;
+
+    }
+
+    .navbar{
+
+        padding:15px 20px;
+
+    }
+
+    .logo{
+
+        font-size:24px;
+
+    }
+
+    .hero-left h1{
+
+        font-size:34px;
+
+    }
+
+    .hero-left h2{
+
+        font-size:22px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        max-width:280px;
+
+    }
+
+    .social-icons{
+
+        gap:12px;
+
+    }
+
+    .social-icons a{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:18px;
+
+    }
+
+    .profile-card{
+
+        width:240px;
+
+        height:240px;
+
+    }
+
+    .contact-form{
+
+        padding:25px;
+
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+
+        font-size:15px;
+
+    }
+
+    .info-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .footer-content h2{
+
+        font-size:28px;
+
+    }
+
+    #backToTop{
+
+        width:48px;
+
+        height:48px;
+
+        right:20px;
+
+        bottom:20px;
+
+    }
+
+}
+
+/* ===========================
+   Extra Small Devices
+=========================== */
+
+@media (max-width:400px){
+
+    .hero-left h1{
+
+        font-size:30px;
+
+    }
+
+    .hero-left h2{
+
+        font-size:20px;
+
+    }
+
+    .section-title h2{
+
+        font-size:28px;
+
+    }
+
+    .project-card img{
+
+        height:200px;
+
+    }
+
+    .timeline-content{
+
+        padding:25px;
+
+    }
+
+}
